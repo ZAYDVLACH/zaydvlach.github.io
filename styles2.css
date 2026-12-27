@@ -135,3 +135,7 @@ h3[id] {
     border-radius: 0px;
   }
   
+/* Space between paragraphs in Markdown posts */
+.post-text.markdown p + p {
+    margin-top: 1.6em;
+}
