@@ -1,0 +1,57 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- <article class="post">
+  <h3>September 17th, 2025</h3>
+  <div class="post-layout">
+    <div class="post-text" id="post-id">
+      <p>Here is my journal entry text…</p>
+      <p>More paragraphs here…</p>
+    </div>
+    <div class="post-image">
+      <img src="images/beach.jpg" alt="Rockaway Beach">
+    </div>
+  </div>
+</article>-->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zayd Vlach</title>
+    <link rel="stylesheet" href="styles2.css" />
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico"/>
+</head>
+
+<body>
+    <header id="main-header">
+        <nav>
+          <a href="index.html"><em>Home</em></a>
+          <a href="blog.html">Blog</a>
+        </nav>
+          <div class="nav-right">
+            <a href="media.html">Books I've Read</a>
+          </div>
+      </header>
+    <!-- this is always there, the header. There is probably a better way to code this.-->
+    <section>
+    <br></br>
+        <h3>Archive</h3>
+        <p>{% for post in site.posts offset:4 %}{% include labels.html %}
+          <a href="#{{ anchor }}">{{ heading }}</a><br>{% endfor %}</p>
+    </br>
+    </section>
+    <main>
+{% for post in site.posts offset:4 %}{% include article.html %}{% endfor %}
+
+        <!-- <marquee style="margin-top:-9px" behavior="scroll" direction="left" scrollamount="7"> 
+            <img src="Vlach Headshot.jpg" style="width:200px; height:175px;"> 
+            
+          </marquee>
+        -->
+
+        <script src="script.js"></script>
+</body>
+
+</html>
