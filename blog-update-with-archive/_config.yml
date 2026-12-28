@@ -1,4 +1,0 @@
-timezone: America/New_York
-kramdown:
-  input: GFM
-  hard_wrap: true
