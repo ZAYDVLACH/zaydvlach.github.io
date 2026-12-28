@@ -1,6 +1,0 @@
-{% assign day = post.date | date: "%-d" %}{% assign m = post.date | date: "%-m" | minus: 1 %}{% assign year = post.date | date: "%Y" %}
-{% assign abbr = "Jan.,Feb.,Mar.,Apr.,May,June,July,Aug.,Sept.,Oct.,Nov.,Dec." | split: "," %}{% assign mon = abbr[m] %}
-{% assign suf = "th" %}{% case day %}{% when "1" or "21" or "31" %}{% assign suf = "st" %}{% when "2" or "22" %}{% assign suf = "nd" %}{% when "3" or "23" %}{% assign suf = "rd" %}{% endcase %}
-{% capture short %}{{ mon }} {{ day }}{{ suf }}{% endcapture %}
-{% capture heading %}{% if post.heading %}{{ post.heading }}{% else %}{{ post.date | date: "%B" }} {{ day }}{{ suf }}, {{ year }}{% endif %}{% endcapture %}
-{% capture anchor %}{{ mon | remove: "." }}{{ day }}{% if year > "2026" %}-{{ year }}{% endif %}{% endcapture %}
